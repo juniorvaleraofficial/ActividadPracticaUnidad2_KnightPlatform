@@ -1,32 +1,30 @@
-# Actividad Práctica Unidad 2 - Knight Platform
+# Knight Platform — Actividad Práctica 4: Enemigos
 
-Proyecto desarrollado en Unity como parte de la asignatura **Programación de Videojuegos**.
+Videojuego de plataformas 2D desarrollado con **Unity 6 y C#** para la asignatura **Programación de Videojuegos (UFHEC)**.
 
-## Descripción
+## Contenido de la práctica
 
-Juego de plataformas 2D donde el jugador controla un caballero que puede:
+En **Level01** se incorporaron enemigos con sprites y animaciones:
 
-- Moverse hacia la izquierda y derecha.
-- Saltar entre plataformas.
-- Utilizar animaciones de Idle, Run y Jump.
-- Interactuar con colisiones y gravedad.
-- Llegar a una meta para completar el nivel.
-- Reiniciar la partida al finalizar.
+- **Enemigo simple:** patrulla una distancia configurada mediante `SimpleEnemy.cs`.
+- **Enemigo complejo:** patrulla, se detiene y persigue al jugador cuando lo detecta, mediante `ComplexEnemy.cs`.
+- **Colisiones:** el contacto físico con un enemigo reinicia el nivel mediante `EnemyCollision.cs`.
+- **Configuración:** enemigos identificados con la etiqueta `Enemy` y la capa `Enemies`, con componentes de física y colisiones 2D.
 
-## Tecnologías utilizadas
+## Ampliación en desarrollo
+
+Se creó **Level02**, un escenario medieval para el futuro combate final. Incluye un dragón con animaciones de reposo, vuelo y ataque de fuego, controlado mediante `DragonBoss.cs`. Esta escena aún está en desarrollo y no es parte de los requisitos obligatorios de esta práctica.
+
+## Tecnologías
 
 - Unity 6
 - C#
-- Rigidbody2D
-- BoxCollider2D
-- Animator
-- Sprites 2D
+- Física 2D y Animator
 
-## Autor
+## Evidencia
 
-**Junior Alexis Valera Rijo**  
-Matrícula: **MT-2023-00518**
+[Video de funcionamiento del juego](https://canva.link/5ry919nqaibkns7)
 
-## Repositorio
+## Próximos pasos
 
-Proyecto realizado con fines académicos.
+Completar la transición entre escenas y las mecánicas del enfrentamiento final en la siguiente práctica.
