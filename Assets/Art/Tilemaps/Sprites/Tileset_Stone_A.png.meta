@@ -1,0 +1,862 @@
+fileFormatVersion: 2
+guid: 3b687ea0793506b489c5eb113963f068
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5648656357665396753
+    second: Platform_Stone_A_0
+  - first:
+      213: 5949968744824526215
+    second: Platform_Stone_A_1
+  - first:
+      213: 5431340322413030808
+    second: Platform_Stone_A_2
+  - first:
+      213: -428033166112445567
+    second: Platform_Stone_A_3
+  - first:
+      213: -6475726201883301224
+    second: Platform_Stone_A_4
+  - first:
+      213: 2364972616599602738
+    second: Platform_Stone_A_5
+  - first:
+      213: -8147952181346995270
+    second: Platform_Stone_A_6
+  - first:
+      213: -6494715739645261616
+    second: Platform_Stone_A_7
+  - first:
+      213: 4148076946347033335
+    second: Platform_Stone_A_8
+  - first:
+      213: 241163923911984066
+    second: Platform_Stone_A_9
+  - first:
+      213: 5560073131604107206
+    second: Platform_Stone_A_10
+  - first:
+      213: 8220200509458353888
+    second: Platform_Stone_A_11
+  - first:
+      213: 344191175901111827
+    second: Platform_Stone_A_12
+  - first:
+      213: -4036189271192620020
+    second: Platform_Stone_A_13
+  - first:
+      213: 5561261305827727619
+    second: Platform_Stone_A_14
+  - first:
+      213: -5710877904989733617
+    second: Platform_Stone_A_15
+  - first:
+      213: -107180530201715502
+    second: Platform_Stone_A_16
+  - first:
+      213: 5870993771050258930
+    second: Platform_Stone_A_17
+  - first:
+      213: -9178944241351989703
+    second: Platform_Stone_A_18
+  - first:
+      213: 722223806812903158
+    second: Platform_Stone_A_19
+  - first:
+      213: -23429261185198521
+    second: Platform_Stone_A_20
+  - first:
+      213: 1069215514443103878
+    second: Platform_Stone_A_21
+  - first:
+      213: 5761332178347228694
+    second: Platform_Stone_A_22
+  - first:
+      213: -8738354448393960174
+    second: Platform_Stone_A_23
+  - first:
+      213: 6363385952781115802
+    second: Platform_Stone_A_24
+  - first:
+      213: 7434438896318625898
+    second: Platform_Stone_A_25
+  - first:
+      213: -6891397448225489578
+    second: Platform_Stone_A_26
+  - first:
+      213: 1560043944520306297
+    second: Platform_Stone_A_27
+  - first:
+      213: 204572306963895952
+    second: Platform_Stone_A_28
+  - first:
+      213: -4881639390995043198
+    second: Platform_Stone_A_29
+  - first:
+      213: -9157598202998973417
+    second: Platform_Stone_A_30
+  - first:
+      213: -3945480065366714581
+    second: Platform_Stone_A_31
+  - first:
+      213: -5664774906564292529
+    second: Platform_Stone_A_32
+  - first:
+      213: -6780939296086708038
+    second: Platform_Stone_A_33
+  - first:
+      213: -6864656324040404689
+    second: Platform_Stone_A_34
+  - first:
+      213: 1569399624250702111
+    second: Platform_Stone_A_35
+  - first:
+      213: 7137587786019501791
+    second: Platform_Stone_A_36
+  - first:
+      213: 3090011109046639480
+    second: Platform_Stone_A_37
+  - first:
+      213: -3237304120683938518
+    second: Platform_Stone_A_38
+  - first:
+      213: 1903781387240692566
+    second: Platform_Stone_A_39
+  - first:
+      213: 3991341113263557273
+    second: Platform_Stone_A_40
+  - first:
+      213: -6815958032277871842
+    second: Platform_Stone_A_41
+  - first:
+      213: -9155596410120062229
+    second: Platform_Stone_A_42
+  - first:
+      213: 3474184019876588433
+    second: Platform_Stone_A_43
+  - first:
+      213: -3003093631657348746
+    second: Platform_Stone_A_44
+  - first:
+      213: -3573564664659723645
+    second: Platform_Stone_A_45
+  - first:
+      213: 3299261244881949908
+    second: Platform_Stone_A_46
+  - first:
+      213: 4463392418828410639
+    second: Platform_Stone_A_47
+  - first:
+      213: 8853372089963490761
+    second: Platform_Stone_A_48
+  - first:
+      213: -7202283183148932851
+    second: Platform_Stone_A_49
+  - first:
+      213: -5907400924069641809
+    second: Platform_Stone_A_50
+  - first:
+      213: 6129476064189936095
+    second: Platform_Stone_A_51
+  - first:
+      213: 1533001778526283720
+    second: Platform_Stone_A_52
+  - first:
+      213: -3867491095098201291
+    second: Platform_Stone_A_53
+  - first:
+      213: 2345267364714490800
+    second: Platform_Stone_A_54
+  - first:
+      213: 6169094975570481209
+    second: Platform_Stone_A_55
+  - first:
+      213: -1446522054371981238
+    second: Platform_Stone_A_56
+  - first:
+      213: 6178857198776229056
+    second: Platform_Stone_A_57
+  - first:
+      213: 7433240953407827736
+    second: Platform_Stone_A_58
+  - first:
+      213: 2008470176495680352
+    second: Platform_Stone_A_59
+  - first:
+      213: 6627106501109919849
+    second: Platform_Stone_A_60
+  - first:
+      213: 1439827088495422288
+    second: Platform_Stone_A_61
+  - first:
+      213: 5632770003325160020
+    second: Platform_Stone_A_62
+  - first:
+      213: 8145348727204918131
+    second: Platform_Stone_A_63
+  - first:
+      213: 5416505698007379602
+    second: Platform_Stone_A_64
+  - first:
+      213: -7431212422225479577
+    second: Platform_Stone_A_65
+  - first:
+      213: -4172546525602567338
+    second: Platform_Stone_A_66
+  - first:
+      213: 7117133150440491278
+    second: Platform_Stone_A_67
+  - first:
+      213: -7244279091899552686
+    second: Platform_Stone_A_68
+  - first:
+      213: 7444637081180820880
+    second: Platform_Stone_A_69
+  - first:
+      213: -4681160928589497152
+    second: Platform_Stone_A_70
+  - first:
+      213: -5322863133104864503
+    second: Platform_Stone_A_71
+  - first:
+      213: -611129724376843807
+    second: Platform_Stone_A_72
+  - first:
+      213: -4014815946847837730
+    second: Platform_Stone_A_73
+  - first:
+      213: 4706758396618781128
+    second: Platform_Stone_A_74
+  - first:
+      213: -8609947952749309186
+    second: Platform_Stone_A_75
+  - first:
+      213: -5671213349266868660
+    second: Platform_Stone_A_76
+  - first:
+      213: 3300097268761340276
+    second: Platform_Stone_A_77
+  - first:
+      213: -3465830141240948905
+    second: Platform_Stone_A_78
+  - first:
+      213: 671606119138105640
+    second: Platform_Stone_A_79
+  - first:
+      213: 1780261528193663300
+    second: Platform_Stone_A_80
+  - first:
+      213: 7790274308559557214
+    second: Platform_Stone_A_81
+  - first:
+      213: 4349040601109559368
+    second: Platform_Stone_A_82
+  - first:
+      213: -3518550808351470988
+    second: Platform_Stone_A_83
+  - first:
+      213: -3510843608642710145
+    second: Platform_Stone_A_84
+  - first:
+      213: 4622158493002717896
+    second: Platform_Stone_A_85
+  - first:
+      213: 6481378942843134062
+    second: Platform_Stone_A_86
+  - first:
+      213: -2055591141186234628
+    second: Platform_Stone_A_87
+  - first:
+      213: 2214180809354791325
+    second: Platform_Stone_A_88
+  - first:
+      213: 4035884263074603071
+    second: Platform_Stone_A_89
+  - first:
+      213: 7419939036744365969
+    second: Platform_Stone_A_90
+  - first:
+      213: 655802234847549146
+    second: Platform_Stone_A_91
+  - first:
+      213: 5929469778119674258
+    second: Platform_Stone_A_92
+  - first:
+      213: 8080505349364715290
+    second: Platform_Stone_A_93
+  - first:
+      213: -2058562355923258016
+    second: Platform_Stone_A_94
+  - first:
+      213: -7534155141065742053
+    second: Platform_Stone_A_95
+  - first:
+      213: 5591310139280114547
+    second: Platform_Stone_A_96
+  - first:
+      213: 3546963521553668905
+    second: Platform_Stone_A_97
+  - first:
+      213: -25931071922549253
+    second: Platform_Stone_A_98
+  - first:
+      213: -7128760759721897755
+    second: Platform_Stone_A_99
+  - first:
+      213: -138281025925395611
+    second: Platform_Stone_A_100
+  - first:
+      213: 8604862457387418971
+    second: Platform_Stone_A_101
+  - first:
+      213: 8085798489558495746
+    second: Platform_Stone_A_102
+  - first:
+      213: -9175840950012258503
+    second: Platform_Stone_A_103
+  - first:
+      213: -7750446123622890336
+    second: Platform_Stone_A_104
+  - first:
+      213: 6615914245366059425
+    second: Platform_Stone_A_105
+  - first:
+      213: 1492404954095638184
+    second: Platform_Stone_A_106
+  - first:
+      213: -3145401674414122516
+    second: Platform_Stone_A_107
+  - first:
+      213: 867444629782619469
+    second: Platform_Stone_A_108
+  - first:
+      213: -3606628160588868517
+    second: Platform_Stone_A_109
+  - first:
+      213: -6800060227748590863
+    second: Platform_Stone_A_110
+  - first:
+      213: 1111500113530928151
+    second: Platform_Stone_A_111
+  - first:
+      213: -1395313910175980035
+    second: Platform_Stone_A_112
+  - first:
+      213: 4250019625663739318
+    second: Platform_Stone_A_113
+  - first:
+      213: 6242999943570623899
+    second: Platform_Stone_A_114
+  - first:
+      213: 8855423332506802271
+    second: Platform_Stone_A_115
+  - first:
+      213: -3498863958189868746
+    second: Platform_Stone_A_116
+  - first:
+      213: 8130774655016356855
+    second: Platform_Stone_A_117
+  - first:
+      213: 8319663866623407924
+    second: Platform_Stone_A_118
+  - first:
+      213: 1165803365494251323
+    second: Platform_Stone_A_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_Stone_A_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e7b845938ffa904f82a449284d9cf9a
+      internalID: 626178957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4774feff20c2bb742a9be75a430b8d08
+      internalID: -1135968856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_2
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e848e52ec3c2cf4d9655aaccc02dabe
+      internalID: -1254392069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cda59bc7dbf5634ea027a63c0cb4716
+      internalID: -1873964598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_4
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb2bb4783ee872b42849cf3d1db7bf2e
+      internalID: -932950148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_5
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 230e0b502d67bdb4ea78c5805ea4debf
+      internalID: 712778043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_6
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51288a2c1ea755843b697ada20601286
+      internalID: 2123056549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_7
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 362
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e651640f0d1acc349a1320d9c31845bb
+      internalID: 1487928903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6533e29da6f5f54dab5727d47da9b4b
+      internalID: 1268684254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a983c99bc4aba4ca286536b5e33088
+      internalID: -488852860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_10
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25612f551d32d545bb05df63ebfdf3b
+      internalID: 1835124291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_11
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072977c5444838744962c3fbb4d11c56
+      internalID: -176995717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_12
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49113b6d60f0aff4cbc48efa436789b9
+      internalID: 1987303130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_13
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6c070579d1696438f236698b10939b
+      internalID: -985313004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_14
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 334fb611186c35f46b8fd77bbd2e8f1f
+      internalID: 548538835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_Stone_A_15
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 0
+        width: 271
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b7cd22f272db247970a64c44e5ee22
+      internalID: -339029856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":2.0},"gridSpriteSize":{"x":271.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Tileset_Stone_A_0: 626178957
+      Tileset_Stone_A_1: -1135968856
+      Tileset_Stone_A_10: 1835124291
+      Tileset_Stone_A_11: -176995717
+      Tileset_Stone_A_12: 1987303130
+      Tileset_Stone_A_13: -985313004
+      Tileset_Stone_A_14: 548538835
+      Tileset_Stone_A_15: -339029856
+      Tileset_Stone_A_2: -1254392069
+      Tileset_Stone_A_3: -1873964598
+      Tileset_Stone_A_4: -932950148
+      Tileset_Stone_A_5: 712778043
+      Tileset_Stone_A_6: 2123056549
+      Tileset_Stone_A_7: 1487928903
+      Tileset_Stone_A_8: 1268684254
+      Tileset_Stone_A_9: -488852860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
