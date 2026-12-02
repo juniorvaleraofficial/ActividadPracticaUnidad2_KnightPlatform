@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 68b3c21c26fbf37429b46df48e5000d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8142963080779712709
+    second: mossy_ruins_foreground_parallax_layer_0
+  - first:
+      213: 3764888541534846715
+    second: mossy_ruins_foreground_parallax_layer_1
+  - first:
+      213: 8156560490523653210
+    second: mossy_ruins_foreground_parallax_layer_2
+  - first:
+      213: -1405032228384565518
+    second: mossy_ruins_foreground_parallax_layer_3
+  - first:
+      213: 3103818777351342126
+    second: mossy_ruins_foreground_parallax_layer_4
+  - first:
+      213: 6316835335531437012
+    second: mossy_ruins_foreground_parallax_layer_5
+  - first:
+      213: 7588326739520314116
+    second: mossy_ruins_foreground_parallax_layer_6
+  - first:
+      213: 6112598025149408272
+    second: mossy_ruins_foreground_parallax_layer_7
+  - first:
+      213: -89319842518730131
+    second: mossy_ruins_foreground_parallax_layer_8
+  - first:
+      213: 7824412500317819534
+    second: mossy_ruins_foreground_parallax_layer_9
+  - first:
+      213: 7926913141520557785
+    second: mossy_ruins_foreground_parallax_layer_10
+  - first:
+      213: 5171348243015883264
+    second: mossy_ruins_foreground_parallax_layer_11
+  - first:
+      213: -4298342204902363848
+    second: mossy_ruins_foreground_parallax_layer_12
+  - first:
+      213: -5450838552155128462
+    second: mossy_ruins_foreground_parallax_layer_13
+  - first:
+      213: 9005730110822985587
+    second: mossy_ruins_foreground_parallax_layer_14
+  - first:
+      213: 7071797563975898587
+    second: mossy_ruins_foreground_parallax_layer_15
+  - first:
+      213: 2830748313253553178
+    second: mossy_ruins_foreground_parallax_layer_16
+  - first:
+      213: 759784050425330498
+    second: mossy_ruins_foreground_parallax_layer_17
+  - first:
+      213: -8032327805162731036
+    second: mossy_ruins_foreground_parallax_layer_18
+  - first:
+      213: -1485125566434344831
+    second: mossy_ruins_foreground_parallax_layer_19
+  - first:
+      213: -210403494950747594
+    second: mossy_ruins_foreground_parallax_layer_20
+  - first:
+      213: 9013447425625600272
+    second: mossy_ruins_foreground_parallax_layer_21
+  - first:
+      213: -714448121161602581
+    second: mossy_ruins_foreground_parallax_layer_22
+  - first:
+      213: 1508025792819773788
+    second: mossy_ruins_foreground_parallax_layer_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8cef857cd910170800000000000000
+      internalID: 8142963080779712709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 564
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe7f196e229f3430800000000000000
+      internalID: 3764888541534846715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 610
+        width: 43
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54f5a20d8ce13170800000000000000
+      internalID: 8156560490523653210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_3
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 622
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f69929e1a2508ce0800000000000000
+      internalID: -1405032228384565518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_4
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 490
+        width: 45
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28c637bbbaf21b20800000000000000
+      internalID: 3103818777351342126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_5
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 578
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db9cf60548e9a750800000000000000
+      internalID: 6316835335531437012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 565
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bd4b407f62f4960800000000000000
+      internalID: 7588326739520314116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_7
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 532
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014e8c7948f44d450800000000000000
+      internalID: 6112598025149408272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_8
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 532
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6af643931ca2cef0800000000000000
+      internalID: -89319842518730131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_9
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 538
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82d199a6b5e59c60800000000000000
+      internalID: 7824412500317819534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_10
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 531
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d665bde08d020e60800000000000000
+      internalID: 7926913141520557785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_11
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 500
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a5dcaf3d154c740800000000000000
+      internalID: 5171348243015883264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_12
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 497
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83da9b9c9883954c0800000000000000
+      internalID: -4298342204902363848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_13
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 505
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27df9c2773bba54b0800000000000000
+      internalID: -5450838552155128462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_14
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 28
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fa4a642d7cafc70800000000000000
+      internalID: 9005730110822985587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_15
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 39
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5914c9a62142260800000000000000
+      internalID: 7071797563975898587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_16
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 37
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14a30cc796d84720800000000000000
+      internalID: 2830748313253553178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_17
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 23
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bfb9f719b4b8a00800000000000000
+      internalID: 759784050425330498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_18
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 37
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e948c51b60778090800000000000000
+      internalID: -8032327805162731036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_19
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18084d57a26c36be0800000000000000
+      internalID: -1485125566434344831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_20
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 27
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632c5f7d22f741df0800000000000000
+      internalID: -210403494950747594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_21
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 14
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b216ada2361d70800000000000000
+      internalID: 9013447425625600272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_22
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 7
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9a7b71835c516f0800000000000000
+      internalID: -714448121161602581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mossy_ruins_foreground_parallax_layer_23
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 13
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51462df7759de410800000000000000
+      internalID: 1508025792819773788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mossy_ruins_foreground_parallax_layer_0: 8142963080779712709
+      mossy_ruins_foreground_parallax_layer_1: 3764888541534846715
+      mossy_ruins_foreground_parallax_layer_10: 7926913141520557785
+      mossy_ruins_foreground_parallax_layer_11: 5171348243015883264
+      mossy_ruins_foreground_parallax_layer_12: -4298342204902363848
+      mossy_ruins_foreground_parallax_layer_13: -5450838552155128462
+      mossy_ruins_foreground_parallax_layer_14: 9005730110822985587
+      mossy_ruins_foreground_parallax_layer_15: 7071797563975898587
+      mossy_ruins_foreground_parallax_layer_16: 2830748313253553178
+      mossy_ruins_foreground_parallax_layer_17: 759784050425330498
+      mossy_ruins_foreground_parallax_layer_18: -8032327805162731036
+      mossy_ruins_foreground_parallax_layer_19: -1485125566434344831
+      mossy_ruins_foreground_parallax_layer_2: 8156560490523653210
+      mossy_ruins_foreground_parallax_layer_20: -210403494950747594
+      mossy_ruins_foreground_parallax_layer_21: 9013447425625600272
+      mossy_ruins_foreground_parallax_layer_22: -714448121161602581
+      mossy_ruins_foreground_parallax_layer_23: 1508025792819773788
+      mossy_ruins_foreground_parallax_layer_3: -1405032228384565518
+      mossy_ruins_foreground_parallax_layer_4: 3103818777351342126
+      mossy_ruins_foreground_parallax_layer_5: 6316835335531437012
+      mossy_ruins_foreground_parallax_layer_6: 7588326739520314116
+      mossy_ruins_foreground_parallax_layer_7: 6112598025149408272
+      mossy_ruins_foreground_parallax_layer_8: -89319842518730131
+      mossy_ruins_foreground_parallax_layer_9: 7824412500317819534
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
