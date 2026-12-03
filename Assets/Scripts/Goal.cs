@@ -6,13 +6,25 @@ public class Goal : MonoBehaviour
     public Texture2D completionPanel;
     public Texture2D replayButton;
     public GameObject goalVisual;
+    // Configuración de la transición entre niveles.
+    [Header("Transición entre niveles")]
+    [SerializeField] private bool loadNextLevel = false;
+    [SerializeField] private string nextSceneName = "Level02";
 
     private bool levelCompleted = false;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && !levelCompleted)
         {
+            // Carga el siguiente nivel si la transición está activada.
+            if (loadNextLevel)
+            {
+                levelCompleted = true;
+                SceneManager.LoadScene(nextSceneName);
+                return;
+            }
+
             levelCompleted = true;
 
             SpriteRenderer renderer = GetComponent<SpriteRenderer>();
