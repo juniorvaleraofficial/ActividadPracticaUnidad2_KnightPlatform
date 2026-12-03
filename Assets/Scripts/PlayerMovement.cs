@@ -133,9 +133,9 @@ public class PlayerMovement : MonoBehaviour
         }
 
         contadorJuego.text =
-            $"Cake: {cakeCount} | Chicken: {chickenCount} | " +
-            $"Coffee: {coffeeCount} | Jam: {jamCount} | " +
-            $"Cookie: {cookieCount}";
+            $"Oro: {cakeCount} | Rubí: {chickenCount} | " +
+            $"Poción: {coffeeCount} | Esmeralda: {jamCount} | " +
+            $"Cristal: {cookieCount}";
     }
 
 
