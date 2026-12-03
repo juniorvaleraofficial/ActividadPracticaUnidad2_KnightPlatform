@@ -479,13 +479,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DragonBoss
   detectionRange: 6
-  flyHeight: 1.5
+  flyHeight: 1.4
   flySpeed: 2
-  chaseSpeed: 2.5
+  chaseSpeed: 2
   stoppingDistance: 1.8
+  groundCollider: {fileID: 907668090}
+  groundClearance: 1.35
   attackCooldown: 3
   attackRange: 2.8
-  attackHeight: 2.5
+  attackHeight: 1.8
 --- !u!1 &212010659
 GameObject:
   m_ObjectHideFlags: 0
@@ -871,6 +873,8 @@ MonoBehaviour:
   completionPanel: {fileID: 2800000, guid: da43778f4a24a1f498e16ed9369d057c, type: 3}
   replayButton: {fileID: 2800000, guid: 3f09f0328a7dae8408021846d2605c59, type: 3}
   goalVisual: {fileID: 630367493}
+  loadNextLevel: 0
+  nextSceneName: Level02
 --- !u!1 &352979698
 GameObject:
   m_ObjectHideFlags: 0

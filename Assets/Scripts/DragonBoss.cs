@@ -1,4 +1,4 @@
-
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -14,6 +14,9 @@ public class DragonBoss : MonoBehaviour
     [SerializeField] private float flySpeed = 2f;
     [SerializeField] private float chaseSpeed = 2.5f;
     [SerializeField] private float stoppingDistance = 1.8f;
+    [Header("Límite inferior de vuelo")]
+    [SerializeField] private Collider2D groundCollider;
+    [SerializeField] private float groundClearance = 1.35f;
 
     [Header("Ataque de fuego")]
     [SerializeField] private float attackCooldown = 3f;
@@ -58,8 +61,14 @@ public class DragonBoss : MonoBehaviour
             return;
         }
 
-        // Calcula la distancia horizontal desde
-        // la posición inicial del dragón.
+        // Mantiene al dragón quieto durante el ataque.
+        if (animator.GetCurrentAnimatorStateInfo(0)
+            .IsName("Dragon_FireAttack"))
+        {
+            return;
+        }
+
+        // Calcula la distancia horizontal del jugador.
         float detectionDistance = Mathf.Abs(
             player.position.x - initialPosition.x
         );
@@ -101,10 +110,18 @@ public class DragonBoss : MonoBehaviour
 
         // El dragón baja o sube según la altura
         // del jugador, sin bajar del suelo.
-        float targetY = Mathf.Max(
-            initialPosition.y,
-            player.position.y + 0.7f
-        );
+        // Ajusta la altura del dragón según la posición del jugador.
+        // Ajusta la altura según la posición del jugador.
+        float targetY = player.position.y + flyHeight;
+
+        // Evita que el cuerpo del dragón atraviese el suelo.
+        if (groundCollider != null)
+        {
+            float minimumY =
+                groundCollider.bounds.max.y + groundClearance;
+
+            targetY = Mathf.Max(targetY, minimumY);
+        }
 
         // Se desplaza hacia el jugador.
         float newX = Mathf.MoveTowards(
@@ -201,9 +218,17 @@ public class DragonBoss : MonoBehaviour
                 "DragonBoss: el fuego alcanzó al jugador."
             );
 
-            SceneManager.LoadScene(
-                SceneManager.GetActiveScene().buildIndex
-            );
+            StartCoroutine(RestartLevel());
         }
+    }
+
+    // Espera antes de reiniciar para mostrar el ataque de fuego.
+    private IEnumerator RestartLevel()
+    {
+        yield return new WaitForSeconds(0.5f);
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
     }
 }
