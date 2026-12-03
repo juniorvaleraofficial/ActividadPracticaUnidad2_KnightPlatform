@@ -57,7 +57,8 @@ public class Goal : MonoBehaviour
 
     private void OnGUI()
     {
-        if (!levelCompleted)
+        // Solo muestra el panel al completar el nivel final.
+        if (!levelCompleted || loadNextLevel)
         {
             return;
         }
@@ -125,9 +126,8 @@ public class Goal : MonoBehaviour
             GUIStyle.none
         ))
         {
-            SceneManager.LoadScene(
-                SceneManager.GetActiveScene().name
-            );
+            // Reinicia el videojuego desde el primer nivel.
+            SceneManager.LoadScene("Level01");
         }
     }
 }
