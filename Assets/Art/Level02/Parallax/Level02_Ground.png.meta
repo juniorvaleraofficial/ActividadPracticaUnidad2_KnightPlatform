@@ -1,0 +1,3720 @@
+fileFormatVersion: 2
+guid: 340f4bc4b70a8e348b4933d9e1b37752
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6194605674169527053
+    second: Level02_Ground_0
+  - first:
+      213: -5033322103785147977
+    second: Level02_Ground_1
+  - first:
+      213: -4696141150924127353
+    second: Level02_Ground_2
+  - first:
+      213: 6913428343297545090
+    second: Level02_Ground_3
+  - first:
+      213: 3990971176766439368
+    second: Level02_Ground_4
+  - first:
+      213: 2764722011798869013
+    second: Level02_Ground_5
+  - first:
+      213: 1538258098843954096
+    second: Level02_Ground_6
+  - first:
+      213: 741823770326344671
+    second: Level02_Ground_7
+  - first:
+      213: 448697329819495319
+    second: Level02_Ground_8
+  - first:
+      213: -4173604234405150127
+    second: Level02_Ground_9
+  - first:
+      213: 6431471375203648360
+    second: Level02_Ground_10
+  - first:
+      213: 2186537335747734647
+    second: Level02_Ground_11
+  - first:
+      213: -3212493551724536441
+    second: Level02_Ground_12
+  - first:
+      213: -2570443628272356534
+    second: Level02_Ground_13
+  - first:
+      213: 179549321476535835
+    second: Level02_Ground_14
+  - first:
+      213: -8222904816198775486
+    second: Level02_Ground_15
+  - first:
+      213: 5662860255952952588
+    second: Level02_Ground_16
+  - first:
+      213: 8246190462908105354
+    second: Level02_Ground_17
+  - first:
+      213: -3207177718533675189
+    second: Level02_Ground_18
+  - first:
+      213: -6638347353116277286
+    second: Level02_Ground_19
+  - first:
+      213: -102557905528122259
+    second: Level02_Ground_20
+  - first:
+      213: 2313421242040603027
+    second: Level02_Ground_21
+  - first:
+      213: -2522208668563668164
+    second: Level02_Ground_22
+  - first:
+      213: 936335853045986797
+    second: Level02_Ground_23
+  - first:
+      213: -1799814137091620055
+    second: Level02_Ground_24
+  - first:
+      213: -2971159837654951195
+    second: Level02_Ground_25
+  - first:
+      213: -1715635480797410707
+    second: Level02_Ground_26
+  - first:
+      213: 6589550437761026332
+    second: Level02_Ground_27
+  - first:
+      213: -3531801639459362009
+    second: Level02_Ground_28
+  - first:
+      213: 203424034578690822
+    second: Level02_Ground_29
+  - first:
+      213: 4379146783398578880
+    second: Level02_Ground_30
+  - first:
+      213: -3284603403948178369
+    second: Level02_Ground_31
+  - first:
+      213: 5792540059305103756
+    second: Level02_Ground_32
+  - first:
+      213: -5421352452838591845
+    second: Level02_Ground_33
+  - first:
+      213: 2369711519528895050
+    second: Level02_Ground_34
+  - first:
+      213: -2881379160269268987
+    second: Level02_Ground_35
+  - first:
+      213: 4263529772977239518
+    second: Level02_Ground_36
+  - first:
+      213: 6722657222012406366
+    second: Level02_Ground_37
+  - first:
+      213: -8335553571734939350
+    second: Level02_Ground_38
+  - first:
+      213: -8208916273900817900
+    second: Level02_Ground_39
+  - first:
+      213: -4929534550303806823
+    second: Level02_Ground_40
+  - first:
+      213: -4890274916377858878
+    second: Level02_Ground_41
+  - first:
+      213: -3296074543668541489
+    second: Level02_Ground_42
+  - first:
+      213: -5663677299089873380
+    second: Level02_Ground_43
+  - first:
+      213: -1690954222187703074
+    second: Level02_Ground_44
+  - first:
+      213: -896213498751904713
+    second: Level02_Ground_45
+  - first:
+      213: -6804125041407537200
+    second: Level02_Ground_46
+  - first:
+      213: 4984836809936340746
+    second: Level02_Ground_47
+  - first:
+      213: -578629948528548032
+    second: Level02_Ground_48
+  - first:
+      213: -4520843872858620128
+    second: Level02_Ground_49
+  - first:
+      213: -6194761220291774475
+    second: Level02_Ground_50
+  - first:
+      213: 2937091804166228324
+    second: Level02_Ground_51
+  - first:
+      213: -7834195680579170566
+    second: Level02_Ground_52
+  - first:
+      213: 3732230503964389361
+    second: Level02_Ground_53
+  - first:
+      213: -3530224366684237769
+    second: Level02_Ground_54
+  - first:
+      213: -3858230777062935509
+    second: Level02_Ground_55
+  - first:
+      213: -3578525503285273738
+    second: Level02_Ground_56
+  - first:
+      213: -5291538093977356532
+    second: Level02_Ground_57
+  - first:
+      213: -6205016256233876168
+    second: Level02_Ground_58
+  - first:
+      213: 548105160651283771
+    second: Level02_Ground_59
+  - first:
+      213: 2161047471649943911
+    second: Level02_Ground_60
+  - first:
+      213: 6057124502442195284
+    second: Level02_Ground_61
+  - first:
+      213: -8927467719213182701
+    second: Level02_Ground_62
+  - first:
+      213: 8438356203575647369
+    second: Level02_Ground_63
+  - first:
+      213: -3064715415328034188
+    second: Level02_Ground_64
+  - first:
+      213: -5101093761174945687
+    second: Level02_Ground_65
+  - first:
+      213: 2766444989053748709
+    second: Level02_Ground_66
+  - first:
+      213: 5562637027432645154
+    second: Level02_Ground_67
+  - first:
+      213: -3600305050169010283
+    second: Level02_Ground_68
+  - first:
+      213: 7421261763494267354
+    second: Level02_Ground_69
+  - first:
+      213: -7819231528966368359
+    second: Level02_Ground_70
+  - first:
+      213: -5833596786821019979
+    second: Level02_Ground_71
+  - first:
+      213: -5865521861035679447
+    second: Level02_Ground_72
+  - first:
+      213: -5254631302135906454
+    second: Level02_Ground_73
+  - first:
+      213: 7454157020079514900
+    second: Level02_Ground_74
+  - first:
+      213: 1318767135041972779
+    second: Level02_Ground_75
+  - first:
+      213: 4186111673167930092
+    second: Level02_Ground_76
+  - first:
+      213: -5700491558900694250
+    second: Level02_Ground_77
+  - first:
+      213: -5219080981589375311
+    second: Level02_Ground_78
+  - first:
+      213: 4194806353895730036
+    second: Level02_Ground_79
+  - first:
+      213: 319082734975176983
+    second: Level02_Ground_80
+  - first:
+      213: 4317394604905867314
+    second: Level02_Ground_81
+  - first:
+      213: -3281859085696150632
+    second: Level02_Ground_82
+  - first:
+      213: -8345638704672458663
+    second: Level02_Ground_83
+  - first:
+      213: -3930672854549590390
+    second: Level02_Ground_84
+  - first:
+      213: -603658166149846197
+    second: Level02_Ground_85
+  - first:
+      213: -5973232592048770184
+    second: Level02_Ground_86
+  - first:
+      213: 37767330680664842
+    second: Level02_Ground_87
+  - first:
+      213: 2050390806003335879
+    second: Level02_Ground_88
+  - first:
+      213: -1944436447312403575
+    second: Level02_Ground_89
+  - first:
+      213: 3494133098276706799
+    second: Level02_Ground_90
+  - first:
+      213: -4890194861821048694
+    second: Level02_Ground_91
+  - first:
+      213: -508094268057517811
+    second: Level02_Ground_92
+  - first:
+      213: 5102335652293904106
+    second: Level02_Ground_93
+  - first:
+      213: 8951407526777437758
+    second: Level02_Ground_94
+  - first:
+      213: -8864465552983395494
+    second: Level02_Ground_95
+  - first:
+      213: -4595887330014909728
+    second: Level02_Ground_96
+  - first:
+      213: 8769360765744312961
+    second: Level02_Ground_97
+  - first:
+      213: 7812287546127735546
+    second: Level02_Ground_98
+  - first:
+      213: 4878988825121592707
+    second: Level02_Ground_99
+  - first:
+      213: -8767133270316197811
+    second: Level02_Ground_100
+  - first:
+      213: 2053993378436102754
+    second: Level02_Ground_101
+  - first:
+      213: 6812494358973592508
+    second: Level02_Ground_102
+  - first:
+      213: 7264992207482065159
+    second: Level02_Ground_103
+  - first:
+      213: -3551615507701538933
+    second: Level02_Ground_104
+  - first:
+      213: -6871467164860508866
+    second: Level02_Ground_105
+  - first:
+      213: -1574527660297871039
+    second: Level02_Ground_106
+  - first:
+      213: 1657726189643950913
+    second: Level02_Ground_107
+  - first:
+      213: -770120574437973237
+    second: Level02_Ground_108
+  - first:
+      213: 5463197399253982207
+    second: Level02_Ground_109
+  - first:
+      213: -7517611443163145953
+    second: Level02_Ground_110
+  - first:
+      213: 4598656762764656779
+    second: Level02_Ground_111
+  - first:
+      213: 2108103344491610171
+    second: Level02_Ground_112
+  - first:
+      213: -2407371138350116989
+    second: Level02_Ground_113
+  - first:
+      213: 1555983708746695803
+    second: Level02_Ground_114
+  - first:
+      213: 5259356318243901125
+    second: Level02_Ground_115
+  - first:
+      213: 5135818377067341997
+    second: Level02_Ground_116
+  - first:
+      213: -1116077316819372318
+    second: Level02_Ground_117
+  - first:
+      213: 1090973459837915281
+    second: Level02_Ground_118
+  - first:
+      213: 3485581885548734599
+    second: Level02_Ground_119
+  - first:
+      213: -1190446308480392759
+    second: Level02_Ground_120
+  - first:
+      213: 1186860498790101110
+    second: Level02_Ground_121
+  - first:
+      213: -246343415705067247
+    second: Level02_Ground_122
+  - first:
+      213: -727585698030514270
+    second: Level02_Ground_123
+  - first:
+      213: 6048309816255495577
+    second: Level02_Ground_124
+  - first:
+      213: -8248288118969609547
+    second: Level02_Ground_125
+  - first:
+      213: -777744885276248066
+    second: Level02_Ground_126
+  - first:
+      213: -548986555330050024
+    second: Level02_Ground_127
+  - first:
+      213: 4220612681804839466
+    second: Level02_Ground_128
+  - first:
+      213: -7261885583149970613
+    second: Level02_Ground_129
+  - first:
+      213: -8090483663120776524
+    second: Level02_Ground_130
+  - first:
+      213: 1831074161798723264
+    second: Level02_Ground_131
+  - first:
+      213: -5588575524451581389
+    second: Level02_Ground_132
+  - first:
+      213: -8352795878185924034
+    second: Level02_Ground_133
+  - first:
+      213: 173883812845865914
+    second: Level02_Ground_134
+  - first:
+      213: 1983389248144889048
+    second: Level02_Ground_135
+  - first:
+      213: 9208382939226364978
+    second: Level02_Ground_136
+  - first:
+      213: -2181941016978610087
+    second: Level02_Ground_137
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level02_Ground_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 498
+        width: 126
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b6e7c4a09a7f550800000000000000
+      internalID: 6194605674169527053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 570
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1b3cbd63c062ab0800000000000000
+      internalID: -5033322103785147977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_2
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 538
+        width: 27
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783c2142184f3deb0800000000000000
+      internalID: -4696141150924127353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 500
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2831e56037e61ff50800000000000000
+      internalID: 6913428343297545090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 536
+        width: 31
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf7cf3e327c26730800000000000000
+      internalID: 3990971176766439368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 493
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51499f785044e5620800000000000000
+      internalID: 2764722011798869013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_6
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 528
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb2672479df85510800000000000000
+      internalID: 1538258098843954096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_7
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 534
+        width: 62
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd32e3ce9cc7b4a00800000000000000
+      internalID: 741823770326344671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_8
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 514
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bae8b18d71a3600800000000000000
+      internalID: 448697329819495319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_9
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 584
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152073fbf016416c0800000000000000
+      internalID: -4173604234405150127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 528
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8634b1ee32d214950800000000000000
+      internalID: 6431471375203648360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 500
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c6f514f14285e10800000000000000
+      internalID: 2186537335747734647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 496
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dd93e922eea63d0800000000000000
+      internalID: -3212493551724536441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_13
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 558
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43f8ad8323f35cd0800000000000000
+      internalID: -2570443628272356534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_14
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 504
+        width: 107
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1675461823ed7200800000000000000
+      internalID: 179549321476535835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_15
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 540
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d8f90f2af52ed80800000000000000
+      internalID: -8222904816198775486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_16
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 546
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dd0c05665869e40800000000000000
+      internalID: 5662860255952952588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_17
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 526
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a820adb298a507270800000000000000
+      internalID: 8246190462908105354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_18
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 532
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47a04b7bd0dd73d0800000000000000
+      internalID: -3207177718533675189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_19
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 544
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad589d9f04adfd3a0800000000000000
+      internalID: -6638347353116277286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_20
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 530
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d649618d024a39ef0800000000000000
+      internalID: -102557905528122259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_21
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 530
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3915ca3dc5cea1020800000000000000
+      internalID: 2313421242040603027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_22
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 608
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c330ad444905ffcd0800000000000000
+      internalID: -2522208668563668164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_23
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 594
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5b4475f788efc00800000000000000
+      internalID: 936335853045986797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_24
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 538
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9238de00496c507e0800000000000000
+      internalID: -1799814137091620055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_25
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 498
+        width: 85
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea5ba99ed154c6d0800000000000000
+      internalID: -2971159837654951195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_26
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 594
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a830bbe96d038e0800000000000000
+      internalID: -1715635480797410707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_27
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 538
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c190440d539c27b50800000000000000
+      internalID: 6589550437761026332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_28
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 546
+        width: 104
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72be1e60f158cfec0800000000000000
+      internalID: -3531801639459362009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_29
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 541
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f6d7e415b2d200800000000000000
+      internalID: 203424034578690822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_30
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 582
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca44cb3ccad5cc30800000000000000
+      internalID: 4379146783398578880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_31
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 528
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3441af4b9eba62d0800000000000000
+      internalID: -3284603403948178369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_32
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 492
+        width: 107
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81d9166e7c336050800000000000000
+      internalID: 5792540059305103756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_33
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 532
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92fc5eeaac73c4b0800000000000000
+      internalID: -5421352452838591845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_34
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 573
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42cbad5218e2e020800000000000000
+      internalID: 2369711519528895050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_35
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 544
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508dfe08be84308d0800000000000000
+      internalID: -2881379160269268987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 548
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed53c974db91b2b30800000000000000
+      internalID: 4263529772977239518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_37
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 522
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a83c0102dab4d50800000000000000
+      internalID: 6722657222012406366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_38
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 560
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29108ea03a225c80800000000000000
+      internalID: -8335553571734939350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_39
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 514
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412f73f3422141e80800000000000000
+      internalID: -8208916273900817900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_40
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 556
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a602db176c69bb0800000000000000
+      internalID: -4929534550303806823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_41
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 530
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc6b439fd0422cb0800000000000000
+      internalID: -4890274916377858878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_42
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 532
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7cd677aadf142d0800000000000000
+      internalID: -3296074543668541489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_43
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 536
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16ed4101839661b0800000000000000
+      internalID: -5663677299089873380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_44
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 494
+        width: 102
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed41e0f08168888e0800000000000000
+      internalID: -1690954222187703074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_45
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 525
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7349bfb32920093f0800000000000000
+      internalID: -896213498751904713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_46
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 530
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df409b1354e291a0800000000000000
+      internalID: -6804125041407537200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_47
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 594
+        width: 80
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a070c87faa2bd2540800000000000000
+      internalID: 4984836809936340746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_48
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 575
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047ad85a02b48f7f0800000000000000
+      internalID: -578629948528548032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_49
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 546
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fb249337cb241c0800000000000000
+      internalID: -4520843872858620128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_50
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 568
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7b42ccd79c70aa0800000000000000
+      internalID: -6194761220291774475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_51
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 591
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4690a0c3f65a2c820800000000000000
+      internalID: 2937091804166228324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_52
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 574
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afecd2e2988574390800000000000000
+      internalID: -7834195680579170566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_53
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 592
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffaca08edb8bc330800000000000000
+      internalID: 3732230503964389361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_54
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 570
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7309b5674af120fc0800000000000000
+      internalID: -3530224366684237769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_55
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 548
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b243fafcc8fc47ac0800000000000000
+      internalID: -3858230777062935509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_56
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 552
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b510db306865ec0800000000000000
+      internalID: -3578525503285273738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_57
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 562
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c073809a32ea096b0800000000000000
+      internalID: -5291538093977356532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_58
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 496
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835d7ad279a53e9a0800000000000000
+      internalID: -6205016256233876168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_59
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 522
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d9d285db24b9700800000000000000
+      internalID: 548105160651283771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_60
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 492
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761737ac9359dfd10800000000000000
+      internalID: 2161047471649943911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_61
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 514
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459b16894aa3f0450800000000000000
+      internalID: 6057124502442195284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_62
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 542
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311188cb8634b1480800000000000000
+      internalID: -8927467719213182701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_63
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 578
+        width: 110
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c175242401b1570800000000000000
+      internalID: 8438356203575647369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_64
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 530
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47275bb3191f775d0800000000000000
+      internalID: -3064715415328034188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_65
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 506
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960c43f30464539b0800000000000000
+      internalID: -5101093761174945687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_66
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 536
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5453f6f03646620800000000000000
+      internalID: 2766444989053748709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_67
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 502
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222ce8287e4723d40800000000000000
+      internalID: 5562637027432645154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_68
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 560
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59791a1d1a5290ec0800000000000000
+      internalID: -3600305050169010283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_69
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 570
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9c34e114e9df660800000000000000
+      internalID: 7421261763494267354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_70
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 578
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993dc6b3a528c7390800000000000000
+      internalID: -7819231528966368359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_71
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 574
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b64cae41a6ea0fa0800000000000000
+      internalID: -5833596786821019979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_72
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 504
+        width: 75
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9212eaab1fa799ea0800000000000000
+      internalID: -5865521861035679447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_73
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 594
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f7a82cbacc317b0800000000000000
+      internalID: -5254631302135906454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_74
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 592
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415e2d1e05c727760800000000000000
+      internalID: 7454157020079514900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_75
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 564
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ae2a1e8b33d4210800000000000000
+      internalID: 1318767135041972779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_76
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 528
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce26a45436e081a30800000000000000
+      internalID: 4186111673167930092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_77
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 594
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6138c923129c3e0b0800000000000000
+      internalID: -5700491558900694250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_78
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 530
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b64e56cf791297b0800000000000000
+      internalID: -5219080981589375311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_79
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 594
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ba1816722f63a30800000000000000
+      internalID: 4194806353895730036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_80
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 528
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711d7209e0c9d6400800000000000000
+      internalID: 319082734975176983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_81
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 578
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2382a94c4877aeb30800000000000000
+      internalID: 4317394604905867314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_82
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 530
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8935132bc8e7472d0800000000000000
+      internalID: -3281859085696150632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_83
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 570
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9583f30b0d55e2c80800000000000000
+      internalID: -8345638704672458663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_84
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 496
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e0d484dd17379c0800000000000000
+      internalID: -3930672854549590390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_85
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 550
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4befd0a8106f97f0800000000000000
+      internalID: -603658166149846197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_86
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 546
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873b526ea90da1da0800000000000000
+      internalID: -5973232592048770184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_87
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 546
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03f559ef2d268000800000000000000
+      internalID: 37767330680664842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_88
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 560
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c24e8a1393747c10800000000000000
+      internalID: 2050390806003335879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_89
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 578
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9832f9d6a59f305e0800000000000000
+      internalID: -1944436447312403575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_90
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 538
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9d7b84a87ad7030800000000000000
+      internalID: 3494133098276706799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_91
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 562
+        width: 53
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8847babea9822cb0800000000000000
+      internalID: -4890194861821048694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_92
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 502
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01050884f2e2f8f0800000000000000
+      internalID: -508094268057517811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_93
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 522
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae60acf0e332fc640800000000000000
+      internalID: 5102335652293904106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_94
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 530
+        width: 39
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3eb35118b9c93c70800000000000000
+      internalID: 8951407526777437758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_95
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 530
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53fcb6ab871bf480800000000000000
+      internalID: -8864465552983395494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_96
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 560
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea2ebac2d02830c0800000000000000
+      internalID: -4595887330014909728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_97
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 529
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182ff65872703b970800000000000000
+      internalID: 8769360765744312961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_98
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 546
+        width: 35
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afad626c122da6c60800000000000000
+      internalID: 7812287546127735546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_99
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 506
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38519788c76a5b340800000000000000
+      internalID: 4878988825121592707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_100
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 499
+        width: 166
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d485b4cadb2e45680800000000000000
+      internalID: -8767133270316197811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_101
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 530
+        width: 67
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a30bc5810418c10800000000000000
+      internalID: 2053993378436102754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_102
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 492
+        width: 116
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb339fc7687da8e50800000000000000
+      internalID: 6812494358973592508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_103
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 514
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70113fecbef62d460800000000000000
+      internalID: 7264992207482065159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_104
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 504
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f5ea4538026bec0800000000000000
+      internalID: -3551615507701538933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_105
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 498
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e359ab82505a3a0a0800000000000000
+      internalID: -6871467164860508866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_106
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 578
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1412be66f67262ae0800000000000000
+      internalID: -1574527660297871039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_107
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 55
+        width: 2122
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14be69cbf2d610710800000000000000
+      internalID: 1657726189643950913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_108
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 455
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03a766fa6bff45f0800000000000000
+      internalID: -770120574437973237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_109
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 142
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb1f50e61d21db40800000000000000
+      internalID: 5463197399253982207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_110
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 128
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1959d2f8341ca790800000000000000
+      internalID: -7517611443163145953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_111
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 132
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80098406f5b1df30800000000000000
+      internalID: 4598656762764656779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_112
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 140
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b304c3692dc714d10800000000000000
+      internalID: 2108103344491610171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_113
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 130
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f0d1854bc479ed0800000000000000
+      internalID: -2407371138350116989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_114
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 124
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74442c60f6f79510800000000000000
+      internalID: 1555983708746695803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_115
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 128
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce4228c4bcfcf840800000000000000
+      internalID: 5259356318243901125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_116
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8a50c6a97164740800000000000000
+      internalID: 5135818377067341997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_117
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 115
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e63c15f795e280f0800000000000000
+      internalID: -1116077316819372318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_118
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 130
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190940dd49ae32f00800000000000000
+      internalID: 1090973459837915281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_119
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 127
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7882babe1464f5030800000000000000
+      internalID: 3485581885548734599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_120
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 112
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e9d2c36faa7fe0800000000000000
+      internalID: -1190446308480392759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_121
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 126
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670b35cd553987010800000000000000
+      internalID: 1186860498790101110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_122
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 126
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111a426f7ffc49cf0800000000000000
+      internalID: -246343415705067247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_123
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 112
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af8c3d99a817e5f0800000000000000
+      internalID: -727585698030514270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_124
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 112
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dba698bb9efe350800000000000000
+      internalID: 6048309816255495577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_125
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2ddb738a1388d80800000000000000
+      internalID: -8248288118969609547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_126
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 128
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef77b33c525e435f0800000000000000
+      internalID: -777744885276248066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_127
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 112
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8184617f2ab9168f0800000000000000
+      internalID: -548986555330050024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_128
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 111
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a7c715fd0a29a30800000000000000
+      internalID: 4220612681804839466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_129
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 106
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bc0d88989983b90800000000000000
+      internalID: -7261885583149970613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_130
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 112
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2c59e39f3d8bf80800000000000000
+      internalID: -8090483663120776524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_131
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 101
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6b86baf38496910800000000000000
+      internalID: 1831074161798723264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_132
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 104
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3320f988b246172b0800000000000000
+      internalID: -5588575524451581389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_133
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 101
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a816f5768e41c80800000000000000
+      internalID: -8352795878185924034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_134
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 97
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb4ed01862c96200800000000000000
+      internalID: 173883812845865914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_135
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d45103430a668b10800000000000000
+      internalID: 1983389248144889048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_136
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 87
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cda50ce7fbacf70800000000000000
+      internalID: 9208382939226364978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level02_Ground_137
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 63
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958a22a943038b1e0800000000000000
+      internalID: -2181941016978610087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level02_Ground_0: 6194605674169527053
+      Level02_Ground_1: -5033322103785147977
+      Level02_Ground_10: 6431471375203648360
+      Level02_Ground_100: -8767133270316197811
+      Level02_Ground_101: 2053993378436102754
+      Level02_Ground_102: 6812494358973592508
+      Level02_Ground_103: 7264992207482065159
+      Level02_Ground_104: -3551615507701538933
+      Level02_Ground_105: -6871467164860508866
+      Level02_Ground_106: -1574527660297871039
+      Level02_Ground_107: 1657726189643950913
+      Level02_Ground_108: -770120574437973237
+      Level02_Ground_109: 5463197399253982207
+      Level02_Ground_11: 2186537335747734647
+      Level02_Ground_110: -7517611443163145953
+      Level02_Ground_111: 4598656762764656779
+      Level02_Ground_112: 2108103344491610171
+      Level02_Ground_113: -2407371138350116989
+      Level02_Ground_114: 1555983708746695803
+      Level02_Ground_115: 5259356318243901125
+      Level02_Ground_116: 5135818377067341997
+      Level02_Ground_117: -1116077316819372318
+      Level02_Ground_118: 1090973459837915281
+      Level02_Ground_119: 3485581885548734599
+      Level02_Ground_12: -3212493551724536441
+      Level02_Ground_120: -1190446308480392759
+      Level02_Ground_121: 1186860498790101110
+      Level02_Ground_122: -246343415705067247
+      Level02_Ground_123: -727585698030514270
+      Level02_Ground_124: 6048309816255495577
+      Level02_Ground_125: -8248288118969609547
+      Level02_Ground_126: -777744885276248066
+      Level02_Ground_127: -548986555330050024
+      Level02_Ground_128: 4220612681804839466
+      Level02_Ground_129: -7261885583149970613
+      Level02_Ground_13: -2570443628272356534
+      Level02_Ground_130: -8090483663120776524
+      Level02_Ground_131: 1831074161798723264
+      Level02_Ground_132: -5588575524451581389
+      Level02_Ground_133: -8352795878185924034
+      Level02_Ground_134: 173883812845865914
+      Level02_Ground_135: 1983389248144889048
+      Level02_Ground_136: 9208382939226364978
+      Level02_Ground_137: -2181941016978610087
+      Level02_Ground_14: 179549321476535835
+      Level02_Ground_15: -8222904816198775486
+      Level02_Ground_16: 5662860255952952588
+      Level02_Ground_17: 8246190462908105354
+      Level02_Ground_18: -3207177718533675189
+      Level02_Ground_19: -6638347353116277286
+      Level02_Ground_2: -4696141150924127353
+      Level02_Ground_20: -102557905528122259
+      Level02_Ground_21: 2313421242040603027
+      Level02_Ground_22: -2522208668563668164
+      Level02_Ground_23: 936335853045986797
+      Level02_Ground_24: -1799814137091620055
+      Level02_Ground_25: -2971159837654951195
+      Level02_Ground_26: -1715635480797410707
+      Level02_Ground_27: 6589550437761026332
+      Level02_Ground_28: -3531801639459362009
+      Level02_Ground_29: 203424034578690822
+      Level02_Ground_3: 6913428343297545090
+      Level02_Ground_30: 4379146783398578880
+      Level02_Ground_31: -3284603403948178369
+      Level02_Ground_32: 5792540059305103756
+      Level02_Ground_33: -5421352452838591845
+      Level02_Ground_34: 2369711519528895050
+      Level02_Ground_35: -2881379160269268987
+      Level02_Ground_36: 4263529772977239518
+      Level02_Ground_37: 6722657222012406366
+      Level02_Ground_38: -8335553571734939350
+      Level02_Ground_39: -8208916273900817900
+      Level02_Ground_4: 3990971176766439368
+      Level02_Ground_40: -4929534550303806823
+      Level02_Ground_41: -4890274916377858878
+      Level02_Ground_42: -3296074543668541489
+      Level02_Ground_43: -5663677299089873380
+      Level02_Ground_44: -1690954222187703074
+      Level02_Ground_45: -896213498751904713
+      Level02_Ground_46: -6804125041407537200
+      Level02_Ground_47: 4984836809936340746
+      Level02_Ground_48: -578629948528548032
+      Level02_Ground_49: -4520843872858620128
+      Level02_Ground_5: 2764722011798869013
+      Level02_Ground_50: -6194761220291774475
+      Level02_Ground_51: 2937091804166228324
+      Level02_Ground_52: -7834195680579170566
+      Level02_Ground_53: 3732230503964389361
+      Level02_Ground_54: -3530224366684237769
+      Level02_Ground_55: -3858230777062935509
+      Level02_Ground_56: -3578525503285273738
+      Level02_Ground_57: -5291538093977356532
+      Level02_Ground_58: -6205016256233876168
+      Level02_Ground_59: 548105160651283771
+      Level02_Ground_6: 1538258098843954096
+      Level02_Ground_60: 2161047471649943911
+      Level02_Ground_61: 6057124502442195284
+      Level02_Ground_62: -8927467719213182701
+      Level02_Ground_63: 8438356203575647369
+      Level02_Ground_64: -3064715415328034188
+      Level02_Ground_65: -5101093761174945687
+      Level02_Ground_66: 2766444989053748709
+      Level02_Ground_67: 5562637027432645154
+      Level02_Ground_68: -3600305050169010283
+      Level02_Ground_69: 7421261763494267354
+      Level02_Ground_7: 741823770326344671
+      Level02_Ground_70: -7819231528966368359
+      Level02_Ground_71: -5833596786821019979
+      Level02_Ground_72: -5865521861035679447
+      Level02_Ground_73: -5254631302135906454
+      Level02_Ground_74: 7454157020079514900
+      Level02_Ground_75: 1318767135041972779
+      Level02_Ground_76: 4186111673167930092
+      Level02_Ground_77: -5700491558900694250
+      Level02_Ground_78: -5219080981589375311
+      Level02_Ground_79: 4194806353895730036
+      Level02_Ground_8: 448697329819495319
+      Level02_Ground_80: 319082734975176983
+      Level02_Ground_81: 4317394604905867314
+      Level02_Ground_82: -3281859085696150632
+      Level02_Ground_83: -8345638704672458663
+      Level02_Ground_84: -3930672854549590390
+      Level02_Ground_85: -603658166149846197
+      Level02_Ground_86: -5973232592048770184
+      Level02_Ground_87: 37767330680664842
+      Level02_Ground_88: 2050390806003335879
+      Level02_Ground_89: -1944436447312403575
+      Level02_Ground_9: -4173604234405150127
+      Level02_Ground_90: 3494133098276706799
+      Level02_Ground_91: -4890194861821048694
+      Level02_Ground_92: -508094268057517811
+      Level02_Ground_93: 5102335652293904106
+      Level02_Ground_94: 8951407526777437758
+      Level02_Ground_95: -8864465552983395494
+      Level02_Ground_96: -4595887330014909728
+      Level02_Ground_97: 8769360765744312961
+      Level02_Ground_98: 7812287546127735546
+      Level02_Ground_99: 4878988825121592707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
