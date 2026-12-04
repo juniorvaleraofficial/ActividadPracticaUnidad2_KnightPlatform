@@ -1,30 +1,53 @@
-# Knight Platform — Actividad Práctica 4: Enemigos
+# Knight Platform — Actividad Práctica 5: Escenografía
 
-Videojuego de plataformas 2D desarrollado con **Unity 6 y C#** para la asignatura **Programación de Videojuegos (UFHEC)**.
+Videojuego de plataformas 2D desarrollado en Unity 6 y C# para la asignatura Programación de Videojuegos de la Universidad UFHEC.
 
-## Contenido de la práctica
+En esta práctica se amplió la escenografía del videojuego, se incorporaron fondos con efecto Parallax, seguimiento de cámara y nuevos enemigos. También se completó la integración del segundo nivel.
 
-En **Level01** se incorporaron enemigos con sprites y animaciones:
+## Funcionalidades implementadas
 
-- **Enemigo simple:** patrulla una distancia configurada mediante `SimpleEnemy.cs`.
-- **Enemigo complejo:** patrulla, se detiene y persigue al jugador cuando lo detecta, mediante `ComplexEnemy.cs`.
-- **Colisiones:** el contacto físico con un enemigo reinicia el nivel mediante `EnemyCollision.cs`.
-- **Configuración:** enemigos identificados con la etiqueta `Enemy` y la capa `Enemies`, con componentes de física y colisiones 2D.
+- Importación y uso de Tilemap para el diseño del terreno.
+- Diseño de escenarios con plataformas, ruinas y elementos decorativos.
+- Seguimiento suave de la cámara al jugador mediante `CameraFollow.cs`.
+- Efecto Parallax mediante `ParallaxLayer.cs` y tres capas de fondo en ambos niveles.
+- Incorporación de enemigos adicionales y ajustes de dificultad.
+- Coleccionables de oro, rubí, poción, esmeralda y cristal en el primer nivel.
+- Reinicio del nivel al caer fuera del escenario o recibir daño de los enemigos.
+- Transición entre niveles y pantalla de finalización con opción de volver a jugar.
 
-## Ampliación en desarrollo
+## Niveles
 
-Se creó **Level02**, un escenario medieval para el futuro combate final. Incluye un dragón con animaciones de reposo, vuelo y ataque de fuego, controlado mediante `DragonBoss.cs`. Esta escena aún está en desarrollo y no es parte de los requisitos obligatorios de esta práctica.
+- **Level01:** escenario de ruinas medievales con plataformas, coleccionables, goblins, esqueletos y caballeros oscuros.
+- **Level02:** escenario del castillo con un dragón que detecta, persigue y realiza ataques de fuego. El jugador debe esquivarlo y alcanzar la meta.
 
-## Tecnologías
+## Controles
+
+| Acción | Teclas |
+| --- | --- |
+| Moverse | A / D o flechas izquierda y derecha |
+| Saltar | Espacio |
+
+## Ejecutar el proyecto
+
+1. Abrir el proyecto con Unity 6.
+2. Abrir la escena `Assets/Scenes/Level01.unity`.
+3. Presionar **Play** para comenzar.
+
+## Tecnologías utilizadas
 
 - Unity 6
 - C#
-- Física 2D y Animator
+- Tilemap y Tile Palette
+- Rigidbody 2D y Box Collider 2D
+- Animator
+- TextMeshPro
+- Git y GitHub
 
-## Evidencia
+## Información académica
 
-[Video de funcionamiento del juego](https://canva.link/5ry919nqaibkns7)
-
-## Próximos pasos
-
-Completar la transición entre escenas y las mecánicas del enfrentamiento final en la siguiente práctica.
+- **Asignatura:** INF-4317 — Programación de Videojuegos.
+- **Actividad:** 5 — Escenografía.
+- **Estudiante:** Junior Alexis Valera Rijo.
+- **Matrícula:** MT-2023-00518.
+- **Docente:** Luis Javiel Fortuna Uribe.
+- **Rama:** `5-actividad-practica-escenografia`.
